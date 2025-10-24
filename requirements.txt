@@ -1,0 +1,11 @@
+transformers>=4.35.0
+accelerate>=0.24.0
+bitsandbytes>=0.41.0
+diffusers>=0.24.0
+gradio>=4.0.0
+scipy>=1.11.0
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+spacy>=3.7.0
+pycountry>=23.12.0
